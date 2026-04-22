@@ -36,6 +36,12 @@
 		component: './RandomUser',
 		icon: 'ArrowsAltOutlined',
 	},
+	{
+        path: '/quan-ly-phong-hoc',
+        name: 'Quản lý phòng học',
+        icon: 'reconciliation',
+        component: './QuanLyPhongHoc',
+    },
 
 	// DANH MUC HE THONG
 	// {
@@ -86,6 +92,7 @@
 		component: './exception/DangCapNhat',
 		layout: false,
 	},
+	
 	{
 		component: './exception/404',
 	},
